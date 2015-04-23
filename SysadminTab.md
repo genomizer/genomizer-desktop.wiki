@@ -25,7 +25,7 @@ Forced refers to if the user must choose that annotation, since Species is force
 The user can also search for annotations, using the name of the annotation.  
   
 ## Genome Files
-The Genome Files area is where Genome Releases are managed, it is also here the sysadmin can add species...?
+The Genome Files tab is where Genome Releases are managed, it is also here the sysadmin can add species...?
 Ok, the Genome Files area is broken.  
 For example: There's an area called "Add new species" where there's a textfield called "Species", right next to that is a button called "Add".  
 However, the listener for the panel doesn't even have a case for that button, so you can't "Add" anything to anywhere.  
