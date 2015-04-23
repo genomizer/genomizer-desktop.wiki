@@ -41,3 +41,19 @@ No idea what "Version" means though.
 In any case there's also an area called "Add new genome release" where the sysadmin can input a version in freetext, a species and genome files for said genome release.  
   
 Not sure how that works though.
+
+# Implementation
+So, I (vb) wasn't sure if I should keep this in a separate page, but since it wasn't going to be that much, and the navigation would be clogged I decided not to  
+Man, i keep for- woah, digressing here, in any case, this part will be way more informal  
+  
+So, the chain is main>|new controller>updateview>updatetabs>sysadminTabUpdate>|GUI.sysadmintabupdate>sysadminTab.setController>|SysadminTab.setContrller>createSysadminTabs
+When i write | i mean code from another file, like, with "sysadminTab.setController>|SysadminTab.setContrller" i mean that the local variable sysadminTab's setController is run, which is the code from SysadminTab. umm... or just go ctrl-alt-h on createSysadminTabs and work your way up to see where everything comes from.  
+Anyway, a jtabbedpane is made, a changelistener is added from SysadminTabChangeListener, and then some buttons are looped through, and it's in there the tabs are created, like, the code  
+`                case ANNOTATIONS:
+                    sysadminTabPane.addTab(button.getValue(),
+                            buildAnnotationsView());
+                    break;`
+is run which basically means that the button with the name ANNOTATIONS opens what is created by buildAnnotationsView, a method that just returns a jpanel.  
+However, the methods are also added in for example buildAnnotationsView and buildGenomeReleaseView. So if you want to change what buttons do in the sysadmin-tab, go there.  
+Oh, and the code that's run when the tabs are pressed is dictated by SysadminTabChangeListener, note however that it's only "change", so if you're in the annotations-view and press annotations nothing happens. Oh, and it just does a case-switch on the names of the buttons something that's kinda slow, wished it could be done with enums or something. 
+Also, since all methods is added in SysadminTabChangeListener it's also there that all threading-errors can arise.
