@@ -19,4 +19,9 @@ Types is either what options the user has when choosing to add said annotation o
 In the case of Species the user can choose between Homo sapiens, Drosophilia melanogaster and Mus musculus.  
 Freetext just means that the user can write anything the user wants.  
   
-Forced refers to if the user must choose that annotation, since Species is forced the user must choose an alternative among the options for Species.
+Forced refers to if the user must choose that annotation, since Species is forced the user must choose an alternative among the options for Species.  
+  
+  
+The user can also search for annotations, using the name of the annotation.  
+  
+## Genome Files
