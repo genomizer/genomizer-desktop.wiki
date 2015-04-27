@@ -39,7 +39,7 @@ Here the acts available from this tab are briefly presented, along with whatever
 
 # Problems
 Some threads seem to be unnecessary, they have apparently added new ones as some kind of default. What they do is also poorly documented and the code could use some refactoring.
-
+**SEVERELY** broken _updateProgress_ Thread started with each new Upload-Tab. This thread will each 100ms check the status of ongoing uploads. The problem is that these never get stopped - meaning that with each login/logout a new updating thread is started...
 ## Planned Changes
 Remove search from upload tab, and make it usable from the search-tab instead. Probably moving directly from search to upload, and not allowing to change experiment under the tab.
 Maybe add support for batch upload somewhere, including adding annotations as an excel-file.  
