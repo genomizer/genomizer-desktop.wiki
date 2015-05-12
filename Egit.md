@@ -20,3 +20,24 @@ So paste that, then insert your username and password, in case you mess up read 
 Select all the branches. "_branches?_" I hear you say, well, git gud or skip ahead and read up on that.  
 Then select where to download the project to, your initial branch (the one most work will be done on, and the one you go back to when you're done working on other stuff).  
 Oh, and take "Import existing Eclipse projects", and you're ready to start.  
+
+### Actually doing stuff 101
+Git is a pretty advanced thing, it's not just "a thing you use when programming", nor is it _just_ revision control, it's as Linus said "the stupid content tracker".  
+I'll only explain how git it used, not what it is, but I still need to mention some things.  
+In git every version of a file isn't stored, but rather, the differences are stored, so if you remove one line of code and add another all you tell git is that you for example removed line 12 and added line 12.  
+Normally you would also say why you did this, so a commit-message is also important.  
+The reason I mentioned this is so that people don't go "b-b-but making many commits is hard! And because of that, bad!" and the proceed to come up with ideas about why it's bad, but trust me, making a whole lot of commits is never bad, since you can always squash multiple commits to become one at a later time should you feel the need.  
+Woah, I should totally move that to a separate section, eh, l8r, gotta go fast.  
+In eclipse, you will now have a bunch of folders and packages, they work about the same as they do on github.  
+If you open a file, change some things and then save, a implication-arrow will appear on the project, the folder the file you just edited is in and the file itself, this means that you have changed things, now to actually send this to everyone else just right-click on the file, folder or project, then select team->commit.  
+Here you should, as previously mentioned write a good message, that makes it obvious what has been done. But don't add a wall of text.  
+Oh, and if you've done a lot of changes everywhere in the file without committing you're a terrible human being, read further ahead about git staging.  
+After committing just to team->push on the project.  
+In case you got some "non-fast-forward rejected"-thing or something read ahead.
+
+### Pulling and Merging ~~aka Dying inside~~
+This title is actually sort of wrong, Pull is "fetch and merge", but I refer to manual merging, like when conflicts arise.  
+If you pull and egit says like "merged" or, like, doesn't seem to generally indicate that something is wrong, then you're good to go and you can safely push.  
+At times though this won't work, if it says "can't merge from multiple heads" or something your eclipse and egit are too old and you need to update to, for example, juno.  
+But if it simply says something about conflict and a red diamond/rhombus appears next to a file then take it easy, merging is usually pretty easy as long as you follow some set rules/norms.  
+First of all, ~~since git usually has a serious problem with empty lines, just~~ get rekt, föreläsning med saker som inte finns i boken, funfunfunfun looking forward to the 4 days of no work.
