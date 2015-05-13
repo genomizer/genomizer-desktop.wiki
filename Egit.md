@@ -76,3 +76,4 @@ Conflicts:
 ```
   
 Then just commit, well, actually, you should probably run the program first to make sure you didn't break something, but whatever.  
+Actually, this thing is too long, I'll make another one for staging.
