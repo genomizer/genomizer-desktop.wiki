@@ -67,8 +67,12 @@ However, now egit was acting retarded or something, so just manually fix the pro
 ![WHY](http://a.pomf.se/nptjng.png)  
 So after removing that the red rhombus and red error-sign should be gone, instead it should be a white asterisk in a black box, which means that the file is staged, but since you've changed it there will also be an implication arrow which means that it's partially-staged, I'll get to that later, when talking about committing the same file multiple files.  
 All you need to do is commit the whole project, it will probable say something like  
+  
+```
 Merge branch 'Tesktop' of https://github.com/genomizer/genomizer-desktop.git into Tesktop  
   
 Conflicts:  
 	src/controller/SysadminController.java  
+```
+  
 Then just commit, well, actually, you should probably run the program first to make sure you didn't break something, but whatever.  
