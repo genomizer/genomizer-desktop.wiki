@@ -60,4 +60,8 @@ Now i will mention the most important thing ever:
 Now for some reason this cut a part of the file off, but since the copy-button is the devil's tools I will avoid it, and use manual copy instead, now instead of selecting a bunch of text I'll just double-click the beginning curly bracket to select the whole method (since the part on the left just ends abruptly)  
 ![](http://a.pomf.se/luwvdu.png)
 then copy, then select the same place on the left and paste, in this case some lines were lost, but they're easy to add
-![lost stuff](http://a.pomf.se/jmwwfe.png)
+![lost stuff](http://a.pomf.se/jmwwfe.png)  
+The last conflict is an actual conflict, one caused by difference, here you have to do some thinking about how to do stuff, again, never copy from right to left.  
+Once you're satisfied rightclick on the file, select team->add to index  
+However, now egit was acting retarded or something, so just manually fix the problems  
+![WHY](http://a.pomf.se/nptjng.png)
