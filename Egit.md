@@ -51,4 +51,10 @@ And now you have a red diamond, and a bunch of text like
 Now you can do this manually, but that's pretty slow and stupid, so don't, since you have tools.  
 Rightclick on the file, team->merge tool and select "Use HEAD (the last local version) of conflicting files"  
 You will now be taken to another view, since there probably a lot of non-conflicting changes (like if you didn't change a line but the new version has), so press Copy All Non-Conflicting Changes  
-![Location of the button](http://a.pomf.se/xmikpr.png)
+![Location of the button](http://a.pomf.se/rqrcrl.png)  
+![](http://a.pomf.se/ycjiny.png)  
+Now to make eclipse care about this, select the java file in the upper-right corner, this will update it so only conflicting merges will be left  
+![](http://a.pomf.se/vupyks.png)  
+Now i will mention the most important thing ever:  
+<u>**NEVER USER COPY WHEN IT'S AN ACTUAL CONFLICT**</u>  
+Now for some reason this cut a part of the file off, but since I never touched that file I'll just select that conflict and select 
