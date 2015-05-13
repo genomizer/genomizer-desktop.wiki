@@ -57,4 +57,7 @@ Now to make eclipse care about this, select the java file in the upper-right cor
 ![](http://a.pomf.se/vupyks.png)  
 Now i will mention the most important thing ever:  
 <u>**NEVER USER COPY WHEN IT'S AN ACTUAL CONFLICT**</u>  
-Now for some reason this cut a part of the file off, but since I never touched that file I'll just select that conflict and select 
+Now for some reason this cut a part of the file off, but since the copy-button is the devil's tools I will avoid it, and use manual copy instead, now instead of selecting a bunch of text I'll just double-click the beginning curly bracket to select the whole method (since the part on the left just ends abruptly)  
+![](http://a.pomf.se/luwvdu.png)
+then copy, then select the same place on the left and paste, in this case some lines were lost, but they're easy to add
+![lost stuff](http://a.pomf.se/jmwwfe.png)
