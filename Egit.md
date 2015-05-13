@@ -41,4 +41,10 @@ If you pull and egit says like "merged" or, like, doesn't seem to generally indi
 At times though this won't work, if it says "can't merge from multiple heads" or something your eclipse and egit are too old and you need to update to, for example, juno.  
 But if it simply says something about conflict and a red diamond/rhombus appears next to a file then take it easy, merging is usually pretty easy as long as you follow some set rules/norms.  
 First of all, since git usually has a serious problem with empty lines, or someone can't use the correct formatter, just set eclipse to remove indentation from empty lines when saving, oh, and remove unused imports as well, nobody will complain.  
-![java->editor->save actions->configure->remove trailing whitespace](http://a.pomf.se/yxngvx.png)
+![java->editor->save actions->configure->remove trailing whitespace](http://a.pomf.se/yxngvx.png)  
+
+### Actually merging
+So, you pulled and it said  
+![Update Result: Result Conflict](http://a.pomf.se/xxwxef.png)  
+And now you have a red diamond, and a bunch of text like  
+![before ======= is your stuff, after is their](http://a.pomf.se/ocyqba.png)
