@@ -47,4 +47,8 @@ First of all, since git usually has a serious problem with empty lines, or someo
 So, you pulled and it said  
 ![Update Result: Result Conflict](http://a.pomf.se/xxwxef.png)  
 And now you have a red diamond, and a bunch of text like  
-![before ======= is your stuff, after is their](http://a.pomf.se/ocyqba.png)
+![before ======= is your stuff, after is their](http://a.pomf.se/ocyqba.png)  
+Now you can do this manually, but that's pretty slow and stupid, so don't, since you have tools.  
+Rightclick on the file, team->merge tool and select "Use HEAD (the last local version) of conflicting files"  
+You will now be taken to another view, since there probably a lot of non-conflicting changes (like if you didn't change a line but the new version has), so press Copy All Non-Conflicting Changes  
+![Location of the button](http://a.pomf.se/xmikpr.png)
