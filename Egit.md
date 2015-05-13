@@ -40,4 +40,5 @@ This title is actually sort of wrong, Pull is "fetch and merge", but I refer to 
 If you pull and egit says like "merged" or, like, doesn't seem to generally indicate that something is wrong, then you're good to go and you can safely push.  
 At times though this won't work, if it says "can't merge from multiple heads" or something your eclipse and egit are too old and you need to update to, for example, juno.  
 But if it simply says something about conflict and a red diamond/rhombus appears next to a file then take it easy, merging is usually pretty easy as long as you follow some set rules/norms.  
-First of all, ~~since git usually has a serious problem with empty lines, just~~ get rekt, föreläsning med saker som inte finns i boken, funfunfunfun looking forward to the 4 days of no work.
+First of all, since git usually has a serious problem with empty lines, or someone can't use the correct formatter, just set eclipse to remove indentation from empty lines when saving, oh, and remove unused imports as well, nobody will complain.  
+![java->editor->save actions->configure->remove trailing whitespace](http://a.pomf.se/yxngvx.png)
