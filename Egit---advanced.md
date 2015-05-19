@@ -37,8 +37,10 @@ Yeah, yeah, this might not cover all the problems, b- but like, a- at least th- 
 But in any case, the part on the left is your file, the part on the right is the index  
 The best way to explain the index is as follows: normally when you commit a file you add all the changes to the file to the index, then it saves the index.  
 Now, you might think you want to save everything separately, but you don't need to since git only remembered differences  
-So now since we have two different changes, let's first copy one of them:
-
+IT should now look something like this:  
+![](http://a.pomf.se/hoobvc.png)  
+So now since we have two different changes, let's first copy one of them:  
+![](http://a.pomf.se/rsbpcu.png)  
 
 Notice in this case that it's cool to use the copy tool, since no lines have been changed.  
 In any case, after that you should select the left part, press ctrl-s, then write a commit message in the lower-right corner and then commit. If it says "nothing staged" save both the left and right parts again.  
