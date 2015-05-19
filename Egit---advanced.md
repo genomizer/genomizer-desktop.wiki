@@ -34,5 +34,9 @@ This will involve a whole lot of manual editing, since egit can think _"from one
 So don't trust egit to handle this the way you want, be pessimistic.  
 ![](http://a.pomf.se/auxlqh.png)  
 Yeah, yeah, this might not cover all the problems, b- but like, a- at least th- three, and that's pretty good...  
-But in any case, the part on the left is your file, the part on the right is the staged part  
+But in any case, the part on the left is your file, the part on the right is the index  
+The best way to explain the index is as follows: normally when you commit a file you add all the changes to the file to the index, then it saves the index.  
+Now, you might think you want to save everything separately, but you don't need to since git only remembered differences  
+So now since we have two different changes, let's first copy one of them:
+
 
