@@ -43,3 +43,20 @@ So now since we have two different changes, let's first copy one of them:
 Notice in this case that it's cool to use the copy tool, since no lines have been changed.  
 In any case, after that you should select the left part, press ctrl-s, then write a commit message in the lower-right corner and then commit. If it says "nothing staged" save both the left and right parts again.  
 Now do the same thing but with the other change(s).  
+In my case i now have two commits, and i can see that one is
+```
+     }
+ 
++
+     /**
+      * Listen to the OK button in the ratioCalc popup. Will hide the window.
+```
+and the other is
+```
+     }
+ 
++
+     /**
+      * Show the ratioCalc popup. TODO: Remove Thread
+```
+So now it's actually possible to use only of them, it's just the history that says that one is after the other, if you want to you can ignore one and thus only keep some of the changes.  
