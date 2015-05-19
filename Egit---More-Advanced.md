@@ -13,4 +13,4 @@ Now it should say like
 Now just select the commit you want to test by itself, rightclick->cherry pick  
 Now it should look like  
 ![](http://a.pomf.se/vraagl.png)
-Now you'll see that it's commit C with commit E, skipping D.  
+Now you'll see that it's basically commit C with commit E, skipping D.  
