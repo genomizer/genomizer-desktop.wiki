@@ -7,7 +7,7 @@ Like, everything you can do with github issues on github you can do in mylyn, bu
 The setup/install is annoying though, but it's worth it.  
 I don't know how it is on the unicomps, but if it is just skim this instead.  
 Start by pressing the arrow next to "new task" in the Task List-view, and select "Add Repository..."  
-![](http://a.pomf.se/zbvigr.png)  
+![](http://a.pomf.se/ssabay.png)  
 Doing this opens a dialog, if you now only see "Bugzilla" it means the github connector isn't installed.  
 So go to the eclipse marketplace, and install the mylyn github connector.  
 Oh, it says "No repository found"?  
