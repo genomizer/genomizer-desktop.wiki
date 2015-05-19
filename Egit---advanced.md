@@ -40,3 +40,6 @@ Now, you might think you want to save everything separately, but you don't need 
 So now since we have two different changes, let's first copy one of them:
 
 
+Notice in this case that it's cool to use the copy tool, since no lines have been changed.  
+In any case, after that you should select the left part, press ctrl-s, then write a commit message in the lower-right corner and then commit. If it says "nothing staged" save both the left and right parts again.  
+Now do the same thing but with the other change(s).  
